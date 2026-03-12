@@ -75,10 +75,15 @@ function App() {
           <div className="bottom">
             <div className="left"></div>
             <div className="right">
-              <p>
+              <h3>
                 Dogstudio is a multidisciplinary <br />
                 creative studio at the intersection <br />
                 of art, design and technology.
+              </h3>
+              <p>
+                Our goal is to deliver amazing experiences that make <br />
+                people talk, and build strategic value for brands, tech, <br />
+                entertainment, arts & culture.
               </p>
             </div>
           </div>

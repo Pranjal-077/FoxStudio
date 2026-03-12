@@ -19,7 +19,7 @@ const Dog = () => {
   const model = useGLTF("/models/dog.drc.glb");
 
   useThree(({ camera, scene, gl }) => {
-    camera.position.z = 0.58;
+    camera.position.z = 0.5;
     gl.toneMapping = THREE.ReinhardToneMapping;
     gl.outputColorSpace = THREE.SRGBColorSpace;
   });
@@ -176,7 +176,7 @@ const Dog = () => {
     const tl = gsap.timeline({
       scrollTrigger: {
         trigger: "#section-1",
-        endTrigger: "#section-3",
+        endTrigger: "#section-4",
         start: "top top",
         end: "bottom bottom",
         scrub: true,
@@ -184,7 +184,7 @@ const Dog = () => {
     });
 
     tl.to(dogModel.current.scene.position, {
-      z: "-=0.75",
+      z: "-=0.6",
       y: "+=0.1"
     })
     .to(dogModel.current.scene.rotation,{
@@ -196,7 +196,7 @@ const Dog = () => {
     }, "third")
     .to(dogModel.current.scene.position, {
       x: "-=0.5",
-      z: "+=0.5",
+      z: "+=0.35",
       y: "-=0.001"
     }, "third")
   }, []);
